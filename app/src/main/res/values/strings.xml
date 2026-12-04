@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Panasonic AC Control Pro</string>
+    <string name="tile_label">AC</string>
+    <string name="widget_desc">Last known AC temperature with a power toggle</string>
+</resources>
